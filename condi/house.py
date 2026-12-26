@@ -1,4 +1,4 @@
-# name and house in harry potter
+# take input name and tell the house in harry potter
 name = input("What's your name? ")
 
 # if - elif approach
